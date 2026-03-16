@@ -20,6 +20,10 @@ int main()
     int arr[] = {1,2,43,4,23};
     int size = sizeof(arr) / sizeof(int);
     sort(arr, size);
+    for(int i = 0; i < size; ++i) {
+        cout << arr[i] << " ";
+    }
+    cout << endl;
 
     return 0;
 }
